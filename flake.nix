@@ -1,9 +1,9 @@
 {
   description = "Build Rust projects with ease. No configuration, no code generation; IFD and sandbox friendly.";
 
-  inputs.nixpkgs.url = "github:NixOS/nixpkgs?ref=nixpkgs-unstable";
+  inputs.nixpkgs.url = "github:meta-introspector/nixpkgs?ref=nixpkgs-unstable?ref=feature/CRQ-016-nixify";
 
-  inputs.fenix.url = "github:nix-community/fenix";
+  inputs.fenix.url = "github:meta-introspector/fenix?ref=feature/CRQ-016-nixify";
   inputs.fenix.inputs.nixpkgs.follows = "nixpkgs";
 
   outputs = { self, nixpkgs, fenix }:
